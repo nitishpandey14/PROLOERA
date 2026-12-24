@@ -72,6 +72,5 @@ const headers={
   'Strict-Transport-Security':'max-age=31536000'
 }
 fs.writeFileSync('dist/_headers','/*\n'+Object.entries(headers).map(([k,v])=>'  '+k+': '+v).join('\n')+'\n/assets/*\n  Cache-Control: public, max-age=86400\n')
-fs.writeFileSync('dist/_redirects','/* /index.html 200\n')
 fs.writeFileSync('dist/security-headers.json',JSON.stringify(headers,null,2))
 console.log('Generated static route previews, sitemap, robots.txt and production security headers for '+site)
