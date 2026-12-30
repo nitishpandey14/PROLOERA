@@ -5,7 +5,7 @@ import { Brand } from './Brand'
 import { safeHttpUrl } from '../lib/content'
 import { useSiteData } from '../lib/siteData'
 import { AnalyticsSettings } from './Analytics'
-const nav=[['/','Home'],['/services','Services'],['/portfolio','Portfolio'],['/about','About'],['/faq','FAQ'],['/contact','Contact']]
+const nav=[['/','Home'],['/services','Services'],['/portfolio','Portfolio'],['/about','About'],['/team','Our Team'],['/faq','FAQ'],['/contact','Contact']]
 export function ScrollTop(){const {pathname}=useLocation();useEffect(()=>{ window.scrollTo(0,0) },[pathname]);return null}
 export default function Layout(){
   const [open,setOpen]=useState(false)

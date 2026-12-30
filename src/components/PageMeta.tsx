@@ -7,6 +7,7 @@ const pages:Record<string,[string,string]>={
   '/services':['Technology Services | PROLOERA','Explore web development, software solutions, UI/UX design, digital products and technology consulting.'],
   '/portfolio':['Portfolio | PROLOERA','Explore published projects and digital solutions by PROLOERA.'],
   '/about':['About PROLOERA','Discover PROLOERA’s technology services, approach and company profile.'],
+  '/team':['Our Team | PROLOERA','Meet the leadership and core team driving PROLOERA’s vision, growth and technology innovation.'],
   '/faq':['Frequently Asked Questions | PROLOERA','Find answers about starting a technology project, pricing, timelines and more.'],
   '/contact':['Contact PROLOERA','Discuss your technology project, request a quote or reach PROLOERA directly.'],
 }
